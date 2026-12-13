@@ -23,13 +23,13 @@ cd <project-folder>
 Install dependencies:
 
 ```bash
-# Add installation commands here
+npm install
 ```
 
 Run the project:
 
 ```bash
-# Add execution command here
+npm run dev
 ```
 
 ## 📁 Project Structure
