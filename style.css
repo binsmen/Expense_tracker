@@ -5,7 +5,8 @@
 }
 
 body{
-    background: linear-gradient(135deg,#2e8b57,#a8d5ba);
+    /* background: linear-gradient(135deg,#2e8b57,#a8d5ba); */
+    background: linear-gradient(135deg,#4f46e5,#a5b4fc);
     min-height: 100vh;
     display: flex;
     align-items: center;
